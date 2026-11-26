@@ -1,0 +1,19 @@
+# Local .terraform directories and files
+**/.terraform/*
+.terraform*
+
+!.terraformrc
+!.terraform.lock.hcl
+
+tfplan
+*.tfplan
+
+# .tfstate files
+*.tfstate
+*.tfstate.*
+
+# own secret vars store.
+personal.auto.tfvars
+
+# generated ansible inventory
+hosts.ini
